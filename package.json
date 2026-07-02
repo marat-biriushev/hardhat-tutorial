@@ -4,6 +4,7 @@
   "type": "module",
   "devDependencies": {
     "@types/node": "^22.20.0",
+    "forge-std": "github:foundry-rs/forge-std#v1.11.0",
     "hardhat": "^3.9.0",
     "typescript": "~6.0.3"
   }
