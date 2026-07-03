@@ -31,4 +31,12 @@ contract CounterTest is Test {
 
     counter.inc();
   }
+
+  function testFuzz_Inc(uint8 x) public {
+    for (uint8 i = 0; i < x; i++) {
+      counter.inc();
+    }
+
+    require(counter.x() == x, "Value after calling inc x times should be x");
+  }
 }
